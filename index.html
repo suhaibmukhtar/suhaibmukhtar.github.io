@@ -3,1396 +3,582 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Portfolio</title>
-
-  <!--
-    - favicon
-  -->
+  <title>Suhaib Mukhtar | AI/ML Engineer &amp; Senior Data Scientist</title>
+  <meta name="description" content="Suhaib Mukhtar is an AI/ML Engineer and Senior Data Scientist building LLM & RAG applications, multimodal computer-vision pipelines and data platforms.">
+  <meta name="theme-color" content="#060A13">
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
 
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="style.css">
-
-  <!--
-    - google font link
-  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
+  <!-- ============ NAV ============ -->
+  <header class="nav" data-nav>
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Suhaib Mukhtar, home">
+        <span class="brand-mark">SM</span>
+        <span class="brand-name">Suhaib Mukhtar</span>
+      </a>
+
+      <nav class="nav-links" data-nav-links aria-label="Primary">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let's Talk <ion-icon name="arrow-forward"></ion-icon></a>
+
+      <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
 
   <main>
 
-    <!--
-      - #SIDEBAR
-    -->
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <canvas class="hero-canvas" data-neural aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
 
-    <aside class="sidebar" data-sidebar>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="status-pill reveal"><span class="pulse"></span> Open to AI/ML &amp; Data roles</p>
 
-      <div class="sidebar-info">
-<!--./assets/images/my-avatar.png-->
-        <figure class="avatar-box">
-          <img src="./assets/images/profile-pic (1).png" alt="Suhaib Mukhtar" width="80">
-        </figure>
+          <p class="hero-hello mono reveal">Hi, I'm</p>
+          <h1 class="hero-title reveal">Suhaib <span class="grad-text">Mukhtar</span></h1>
+          <p class="hero-role reveal">AI/ML Engineer &amp; Senior Data Scientist</p>
 
-        <div class="info-content">
-          <h1 class="name" title="Richard hanrick">Suhaib Mukhtar</h1>
-
-          <p class="title">Python Developer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:suhaibmukhtar2@gmail.com" class="contact-link">suhaibmukhtar2@gamil.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+916005709811" class="contact-link">+91 6005709811</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="2023-07-15">July 15, 2001</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Shaheed Bhagat Singh Nagar, Ludhiana, Punjab</address>
-            </div>
-
-          </li>
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://www.facebook.com/darsuhaib74" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/suhaib-mukhtar-63777b217" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.instagram.com/suhaib_mukhtar/" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-          <li class="social-item">
-            <a href="https://github.com/suhaibmukhtar" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <!-- <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
-          </li> -->
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text" style="text-align: justify;">
-          <p>
-            I am Suhaib Mukhtar, a tech enthusiast with a B.Tech in Computer Science from the University of Kashmir (CGPA: 8.14). I have experience working as a Python Developer at Education Culture Pvt Ltd, where I developed and deployed machine learning algorithms that improved fraud detection by 10% and enhanced sentiment analysis models by 13%. During my time at IIT Delhi, I worked as a Junior Research Fellow, where I improved data accuracy by 7% through data cleaning and dimensionality reduction techniques. I also interned as an AI-ML researcher at IIT Delhi, leading the development of slip detection algorithms and neural network-based haptic solutions, increasing accuracy by 18%. I have successfully led projects in customer churn analysis, multiclass classification, and human activity recognition, achieving high accuracy in predicting behaviors. My deep learning expertise spans projects like drug review sentiment analysis using advanced models like LSTM, Bi-LSTM, and BERT. My technical skills include Python, C, C++, SQL, and expertise in tools like VS Code, PyCharm, AWS, Flask, and machine learning pipelines. I thrive on solving real-world problems through technology, blending theoretical knowledge with hands-on experience to create impactful solutions.
+          <p class="hero-typed reveal">
+            I build <span class="typed" data-typed='["LLM & RAG applications", "multimodal vision pipelines", "AI agents with LangGraph", "data platforms & dashboards"]'>LLM &amp; RAG applications</span><span class="caret" aria-hidden="true"></span>
           </p>
-          <p>
-            Join me as I continue to push the boundaries of innovation and explore new horizons in technology and beyond!
+
+          <p class="hero-desc reveal">
+            I turn messy real-world data into reliable decisions, shipping production AI end to end, from
+            model and pipeline to API, dashboard and audit trail.
           </p>
-        </section>
 
-
-
-        <!--
-          - service
-        -->
-
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/ic.png" alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Deep Learning</h4>
-<!--                 <a id='personal' href='#' class="navbar-link  active" data-nav-link>View Projects</a> -->
-                <p class="service-item-text" style="text-align: justify;">
-                  In Deep learning(DL), i am Skillful in developing neural network architectures such as ANN, CNN, RNN, LSTM, their combinations(Hybrids) and Transfer Learning, from careful setup, effective training, thoughtful evaluation and Model Deployment. To gain hands-on-experience i have implemented various projects in DL, which are making use of technologies such as Natural Language Processing (NLP), computer vision etc.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
-
-                <p class="service-item-text" style="text-align: justify;">
-                  Basic-quality development of sites at the intermediate level. Able to develop the interfaces for the AI models so that to deploy these models over hosting website and make them interactive and userfriendly.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/download (2).png" alt="mobile app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Machine Learning</h4>
-
-                <p class="service-item-text" style="text-align: justify;">
-                  Professional development of Machine Learning(ML) models/Algorithms, making use of Pipelines. Able to gather domain knowledge as quickly,using knowledge to perform Data Pre-processing, EDA, Feature Engineering, Model Selection & Development and at the end Deployment of the ML models, which makes them accessbile to all of the Clients/users
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/download (3).png" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Natural Language Processing(NLP)</h4>
-
-                <p class="service-item-text" style="text-align: justify;">
-                  In Nlp i am able to perform Data refinement using Natural Language Processing(NLP), utilizing advanced Data Cleaning techniques, Text representation, Development of Models and then deployment to make it useful for public use. Skilled in deploying various Machine learning, Deep learning and GenAI based models that are able to capute the semantic meaning and preserving the Context.
-                </p>
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Certifications</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/download (8).png" alt="Coursera" class='round-image' width="60" data-testimonials-avatar >
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Supervised ML:</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    <div class="certification-button">
-                      <a href="https://www.coursera.org/account/accomplishments/verify/YZ246Z4MBARQ?utm_source%3Dandroid%26utm_medium%3Dcertificate%26utm_content%3Dcert_image%26utm_campaign%3Dsharing_cta%26utm_product%3Dcourse" target="_blank">View Certification</a>
-                    </div>
-                    <br style="text-align: justify;"> Certification from the coursera under the Andrew Ng. In this certified course i understood the concept of regression and classification.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/download (8).png" alt="Crash course python" class='round-image' width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Crash Course on python</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    <div class="certification-button">
-                      <a href="https://www.coursera.org/account/accomplishments/verify/JWM35W35WSCF?utm_source%3Dandroid%26utm_medium%3Dcertificate%26utm_content%3Dcert_image%26utm_campaign%3Dsharing_cta%26utm_product%3Dcourse" target="_blank">View Certification</a>
-                    </div><br style="text-align: justify;">
-                    Got certified from coursera on python crash course. In this course i understood the basic concepts of python and implementation of basic four data-types in python.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/download (8).png" alt="project" class="round-image" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Amazon Echo Reviews Sentiment Analysis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    <div class="certification-button">
-                      <a href="https://www.coursera.org/account/accomplishments/verify/FELP97C6N6QM?utm_source%3Dandroid%26utm_medium%3Dcertificate%26utm_content%3Dcert_image%26utm_campaign%3Dsharing_cta%26utm_product%3Dcourse" target="_blank">View Certification</a>
-                    </div><br style="text-align: justify;">
-                    it was a guided project in which we i understood the concept of data acquisition, data pre-processing such as removaing stop words,tokenization & padding, implement naive bayes classifier.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/download (8).png" alt="BERT" class='round-image' width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Fine tune BERT for Text-classification</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    <div class="certification-button">
-                      <a href="https://www.coursera.org/account/accomplishments/verify/L2QZ4J8KADVM?utm_source%3Dandroid%26utm_medium%3Dcertificate%26utm_content%3Dcert_image%26utm_campaign%3Dsharing_cta%26utm_product%3Dcourse" target="_blank">View Certification</a>
-                    </div><br>
-                    In this course i learned how to use the BERT model for text-classification
-                  </p>
-                </div>
-
-              </div>
-            </li>
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/Internshala.png" alt="BERT" class='round-image' width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Web development from intershala</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    <div class="certification-button">
-                      <a href="https://trainings.internshala.com/s/v/160023/4c326095" target="_blank">View Certification</a>
-                    </div><br>
-                    in this course i learned html, css, js, DBMS and was a great experience at starting of my carrier.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <!-- <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div> -->
-
-          </section>
-
-        </div>
-
-
-        <!--
-          - clients
-        -->
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-        <!-- Download button -->
-  <div class="download">
-    <!-- Download button with a link to the resume on GitHub -->
-    <a href="resumes/Suhaib_mukhtar_updated%20(2).pdf" class="download" target="_blank">
-        Download Resume Of Suhaib Mukhtar
-    </a>
-</div>
-
-        <!-- JavaScript to trigger the download -->
-<!-- <script>
-  function downloadFile() {
-    // Replace 'your_resume.pdf' with the actual file name and extension
-    var fileName = 'Suhaib_mukhtar_updated%20(2).pdf';
-    
-    // Create an anchor element
-    var link = document.createElement('a');
-    
-    // Set the download attribute and file name
-    link.download = fileName;
-    
-    // Create a blob with file content (you can replace this with actual file content)
-    var blob = new Blob(['Your resume content goes here.'], { type: 'application/pdf' });
-    
-    // Set the href attribute to the blob URL
-    link.href = window.URL.createObjectURL(blob);
-    
-    // Append the link to the body
-    document.body.appendChild(link);
-    
-    // Trigger a click event on the link to initiate the download
-    link.click();
-    
-    // Remove the link from the body
-    document.body.removeChild(link);
-  }
-</script> -->
-        <section class="timeline">
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">View my work <ion-icon name="arrow-forward"></ion-icon></a>
+            <a href="resumes/Suhaib_Mukhtar_Resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener"><ion-icon name="download-outline"></ion-icon> Download CV</a>
           </div>
 
-          <ol class="timeline-list">
+          <div class="hero-social reveal">
+            <a href="https://github.com/suhaibmukhtar" target="_blank" rel="noopener" aria-label="GitHub"><ion-icon name="logo-github"></ion-icon></a>
+            <a href="https://www.linkedin.com/in/suhaib-mukhtar-63777b217" target="_blank" rel="noopener" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+            <a href="mailto:suhaibmukhtar2@gmail.com" aria-label="Email"><ion-icon name="mail-outline"></ion-icon></a>
+            <span class="hero-social-line"></span>
+            <span class="mono hero-social-label">Srinagar, India · Remote-ready</span>
+          </div>
+        </div>
 
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Bachelor of Technology (B.Tech)</h4>
-
-              <span>North Campus University Of Kashmir</span>
-              <span>2019-2023</span>
-
-              <p class="timeline-text">CGPA: 8.14</p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Post-Matric</h4>
-              <span>GBHS Hazratbal, Srinagar, Kashmir</span>
-              <span>2018 — 2019</span>
-
-              <p class="timeline-text">Percentage: 72%</p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Matric</h4>
-              <span>GBHS Batapora, Hazratbal, Srinagar, Kashmir</span>
-              <span>2016— 2017</span>
-
-              <p class="timeline-text">
-               Percentage: 77%
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="orbit">
+            <div class="orbit-ring"></div>
+            <div class="orbit-track">
+              <span class="orbit-node n1"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg" alt=""></span>
+              <span class="orbit-node n2"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg" alt=""></span>
+              <span class="orbit-node n3"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/opencv.svg" alt=""></span>
+              <span class="orbit-node n4"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlebigquery.svg" alt=""></span>
             </div>
-
-            <h3 class="h3">Experience</h3>
+            <div class="portrait">
+              <img src="./assets/images/profile-pic (7).png" alt="Portrait of Suhaib Mukhtar" width="600" height="600">
+            </div>
           </div>
 
-          <ol class="timeline-list">
-            <li class="timeline-item">
+          <div class="float-card terminal">
+            <div class="terminal-bar"><i></i><i></i><i></i><span class="mono">qc_engine.py</span></div>
+            <pre class="mono"><span class="t-line l1"><span class="t-dim">$</span> verify --item QC-48213</span>
+<span class="t-line l2"><span class="t-acc">›</span> ocr      SN extracted <span class="t-ok">✓</span></span>
+<span class="t-line l3"><span class="t-acc">›</span> rules    12/12 checks <span class="t-ok">✓</span></span>
+<span class="t-line l4">{ <span class="t-key">"status"</span>: <span class="t-ok">"PASS"</span>, <span class="t-key">"conf"</span>: 0.94 }</span></pre>
+          </div>
 
-              <h4 class="h4 timeline-item-title">Python Developer</h4>
-            
-              <span>April 2024 – Present</span>
-            
-              <p class="timeline-text" style="text-align: justify;">
-                Currently working as a Python Developer at Education Culture Pvt Ltd, focusing on implementing advanced machine learning solutions for real-world applications in the financial services sector.
-                <br><b style="color: white;">Tasks:</b>
-                <br>
-                <ul style="color: white;">
-                  <li style="color: #FFFDE7;">Developed and deployed machine learning algorithms that improved fraud detection rates by 10%.</li>
-                  <li style="color: #FFFDE7;">Collaborated with a team of experts to design and implement a natural language processing (NLP) model, increasing sentiment analysis accuracy by 13% and reducing processing time by 3%.</li>
-                </ul>
-              </p>
-            
-            </li>
+          <div class="float-card metric">
+            <span class="mono metric-label">records validated</span>
+            <strong class="grad-text">50K+</strong>
+            <div class="bars"><i style="--h:40%"></i><i style="--h:62%"></i><i style="--h:48%"></i><i style="--h:80%"></i><i style="--h:68%"></i><i style="--h:94%"></i></div>
+          </div>
+        </div>
+      </div>
 
-            <li class="timeline-item">
-            
-              <h4 class="h4 timeline-item-title">Junior Research Fellow</h4>
-            
-              <span>March 2024 – April 2024</span>
-            
-              <p class="timeline-text" style="text-align: justify;">
-                Served as a Junior Research Fellow at IIT Delhi, contributing to data optimization techniques and enhancing dataset quality for AI/ML research projects.
-                <br><b style="color: white;">Tasks:</b>
-                <br>
-                <ul style="color: white;">
-                  <li style="color: #FFFDE7;" style="text-align: justify;">Conducted data cleaning and applied dimensionality reduction techniques to improve data accuracy by 7%.</li>
-                  <li style="color: #FFFDE7;" style="text-align: justify;">Utilized tools such as Principal Component Analysis (PCA) to eliminate irrelevant features from large datasets.</li>
-                </ul>
-              </p>
-            
-            </li>
+      <div class="container">
+        <ul class="stats reveal">
+          <li><strong><span data-count="50" data-suffix="K+">50K+</span></strong><span>QC records validated by my pipelines</span></li>
+          <li><strong><span data-count="94.4" data-decimals="1" data-suffix="%">94.4%</span></strong><span>serial / IMEI detection rate</span></li>
+          <li><strong><span data-count="8" data-prefix="~" data-suffix="K">~8K</span></strong><span>vehicle installs tracked live</span></li>
+          <li><strong><span data-count="3" data-suffix="+ yrs">3+ yrs</span></strong><span>building AI/ML, from IIT Delhi research to production</span></li>
+        </ul>
+      </div>
+    </section>
 
-            <li class="timeline-item">
-            
-              <h4 class="h4 timeline-item-title">AI-ML Intern</h4>
-            
-              <span>Nov 2023 – Feb 2024</span>
-            
-              <p class="timeline-text" style="text-align: justify;">
-                Gained hands-on experience during my AI/ML internship at IIT Delhi, where I led projects on slip detection and neural network-based haptic systems.
-                <br><b style="color: white;">Tasks:</b>
-                <br>
-                <ul style="color: white;" style="text-align: justify;">
-                  <li style="color: #FFFDE7;" style="text-align: justify;">Led the development of slip detection algorithms and applied haptic signals for object shape recognition, improving accuracy by 18%.</li>
-                  <li style="color: #FFFDE7;" style="text-align: justify;">Managed a team of two interns to design APIs for integrating threading-based control of robots with ROS backbone via a 5G test-bed.</li>
-                </ul>
-              </p>
-            
-            </li>
-            <!-- <li class="timeline-item">
+    <!-- ============ MARQUEE ============ -->
+    <section class="marquee" aria-label="Technologies I work with">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg" alt="">Python</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg" alt="">LangChain</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg" alt="">OpenAI</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlegemini.svg" alt="">Gemini</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/anthropic.svg" alt="">Anthropic</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/pytorch.svg" alt="">PyTorch</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg" alt="">FastAPI</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postgresql.svg" alt="">PostgreSQL</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlebigquery.svg" alt="">BigQuery</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/dbt.svg" alt="">dbt</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/looker.svg" alt="">Looker Studio</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/docker.svg" alt="">Docker</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg" alt="">React</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/opencv.svg" alt="">OpenCV</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg" alt="">Python</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg" alt="">LangChain</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg" alt="">OpenAI</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlegemini.svg" alt="">Gemini</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/anthropic.svg" alt="">Anthropic</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/pytorch.svg" alt="">PyTorch</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg" alt="">FastAPI</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postgresql.svg" alt="">PostgreSQL</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlebigquery.svg" alt="">BigQuery</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/dbt.svg" alt="">dbt</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/looker.svg" alt="">Looker Studio</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/docker.svg" alt="">Docker</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg" alt="">React</span>
+          <span><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/opencv.svg" alt="">OpenCV</span>
+        </div>
+      </div>
+    </section>
 
-              <h4 class="h4 timeline-item-title">Art director</h4>
-
-              <span>2013 — 2015</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web designer</h4>
-
-              <span>2010 — 2013</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
-            </li> -->
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Python Programming</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Natural Language Processing(NLP)</h5>
-                <data value="85">85%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-
-            </li>
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">SQL and RDBMS</h5>
-                <data value="85">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-
-            </li>
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Deep Learning</h5>
-                <data value="75">75%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 75%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Machine Learning</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-          </li>
-          <li class="skills-item">
-
-            <div class="title-wrapper">
-              <h5 class="h5">Transformer models</h5>
-              <data value="60">60%</data>
-            </div>
-
-            <div class="skill-progress-bg">
-              <div class="skill-progress-fill" style="width: 60%;"></div>
-            </div>
-
-          </li>
-        </li>
-          <li class="skills-item">
-
-            <div class="title-wrapper">
-              <h5 class="h5">Web development</h5>
-              <data value="60%">60%</data>
-            </div>
-
-            <div class="skill-progress-bg">
-              <div class="skill-progress-fill" style="width: 60%;"></div>
-            </div>
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">C programming</h5>
-                <data value="87%">87%</data>
-              </div>
-  
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 87%;"></div>
-              </div>
-
-          </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow mono">01 · About</p>
+          <h2 class="section-title">I turn messy, real-world data into <span class="grad-text">reliable AI decisions</span>.</h2>
         </header>
 
-        <section class="projects">
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I'm a <strong>Senior Data Scientist at CodefyU</strong>, where I was promoted from AI-ML Developer. Day to
+              day I design pipelines that combine multimodal LLMs (Gemini, Gemma, Anthropic), OCR and rule-based
+              validation to verify installation photos and extract serial numbers and IMEIs at scale.
+            </p>
+            <p>
+              I also build the systems around the models: a client-facing field-operations portal (FastAPI,
+              PostgreSQL, React), analytics pipelines in dbt and BigQuery, and Looker Studio KPI dashboards. I care
+              about what makes AI trustworthy in production: deterministic decision logic, retries, observability,
+              tests and a clear path for human review.
+            </p>
+            <p>
+              My journey started in research at <strong>IIT Delhi's Bharti Haptics Lab</strong>, where I progressed
+              from AI/ML Intern to Junior Research Fellow working on robotic teleoperation and slip detection.
+            </p>
+          </div>
 
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-            <!-- <li class="filter-item">
-              <button data-filter-btn>Data science</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li> -->
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <!-- <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div> -->
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-              <li class="select-item">
-                <button data-select-item>Data Science</button>
-              </li>
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
+          <aside class="glance card reveal">
+            <p class="eyebrow mono">At a glance</p>
+            <ul>
+              <li><ion-icon name="briefcase-outline"></ion-icon><div><span>Current</span><strong>Senior Data Scientist · CodefyU</strong></div></li>
+              <li><ion-icon name="flask-outline"></ion-icon><div><span>Research</span><strong>IIT Delhi · Bharti Haptics Lab</strong></div></li>
+              <li><ion-icon name="school-outline"></ion-icon><div><span>Education</span><strong>B.Tech CS · University of Kashmir · 8.14 CGPA</strong></div></li>
+              <li><ion-icon name="location-outline"></ion-icon><div><span>Based in</span><strong>Srinagar, India · open to remote &amp; international</strong></div></li>
             </ul>
+          </aside>
+        </div>
 
+        <ul class="services">
+          <li class="service card reveal">
+            <span class="service-num mono">01</span>
+            <div class="icon-tile"><ion-icon name="sparkles-outline"></ion-icon></div>
+            <h3>Generative AI &amp; LLMs</h3>
+            <p>RAG systems, LLM apps and LangGraph agents with guardrails, evaluation and LangSmith tracing.</p>
+          </li>
+          <li class="service card reveal">
+            <span class="service-num mono">02</span>
+            <div class="icon-tile"><ion-icon name="scan-outline"></ion-icon></div>
+            <h3>Multimodal AI &amp; Vision</h3>
+            <p>Image verification, OCR and document intelligence: automated QC with PASS / FAIL / NEEDS REVIEW decisions.</p>
+          </li>
+          <li class="service card reveal">
+            <span class="service-num mono">03</span>
+            <div class="icon-tile"><ion-icon name="analytics-outline"></ion-icon></div>
+            <h3>Machine Learning &amp; Data Science</h3>
+            <p>Predictive modeling, NLP and BERT classification, fraud detection and statistics, shipped with MLOps.</p>
+          </li>
+          <li class="service card reveal">
+            <span class="service-num mono">04</span>
+            <div class="icon-tile"><ion-icon name="git-network-outline"></ion-icon></div>
+            <h3>Data Platforms &amp; Automation</h3>
+            <p>FastAPI / PostgreSQL / React portals, dbt + BigQuery models, Looker dashboards and API integrations.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow mono">02 · Skills</p>
+          <h2 class="section-title">The stack behind the <span class="grad-text">systems</span>.</h2>
+        </header>
+
+        <div class="skill-groups">
+          <div class="skill-group card reveal">
+            <h3><ion-icon name="sparkles-outline"></ion-icon> Generative AI</h3>
+            <ul class="tiles">
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg" alt="">LangChain</li>
+              <li><ion-icon name="git-network-outline"></ion-icon>LangGraph</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg" alt="">OpenAI</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlegemini.svg" alt="">Gemini</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/anthropic.svg" alt="">Anthropic</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/huggingface.svg" alt="">Hugging Face</li>
+              <li><ion-icon name="pulse-outline"></ion-icon>LangSmith</li>
+              <li><ion-icon name="library-outline"></ion-icon>RAG · Qdrant</li>
+            </ul>
           </div>
 
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="Data science">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/sentiment_pic2.png" alt="sentiment_analysis" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Sentiment Analysis Using DL</h3>
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/Sentiment_analysis_using_various_DL_architectures" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-            <li class="project-item  active" data-filter-item data-category="Data science">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/customer_churn.jpg" alt="Customer Churn Analysis" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Customer Churn Analysis</h3>
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/Customer-Churn-Analysis" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-            <li class="project-item  active" data-filter-item data-category="Data science">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/nlp2.png" alt="orizon" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Amazon Echo Reviews using NLP</h3>
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/Amazon-Echo-reviews-using-NLP" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Data science">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/bert2.jpg" alt="fundo" loading="lazy">
-                </figure>
-
-                <h3 class="project-title"></h3>
-
-                <p class="project-category">Fine Tunning BERT+LSTM Model</p>
-
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/Fine-tune-bert-lstm-for-sentiment-analysis" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Data science">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/data-scraping.jpg" alt="brawlhalla" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Scraping And Analysis Of Text</h3>
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/Data_scraping-Text-analysis" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/webpage2.jpg" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Web Pages using HTML CSS JS</h3>
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/Web_pages" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/pglife.jpg" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">PG Life</h3>
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/PG_life" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/ML.jfif" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">ML APP</h3>
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/ML_APP" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/llm.jfif" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">LLM model using Langchain</h3>
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/LLM_model_using_Langchain" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/OIP.jfif" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Ball tracking and Detection</h3>
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/BasketBall_tracking" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/motion.jfif" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Alarm System Using Movement Detection</h3>
-              </a>
-              <div class='suhaib'>
-                <a href="https://github.com/suhaibmukhtar/Alarm_system_movement_detection" target="_blank" rel="noopener noreferrer">
-                  <img src="./assets/images/git.png" alt="GitHub Logo" width="32" height="32">
-                  GitHub
-                </a>
-              </div>
-            </li>
-            <!-- <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li> -->
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <!-- <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
+          <div class="skill-group card reveal">
+            <h3><ion-icon name="analytics-outline"></ion-icon> ML &amp; Computer Vision</h3>
+            <ul class="tiles">
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg" alt="">Python</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/pytorch.svg" alt="">PyTorch</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tensorflow.svg" alt="">TensorFlow</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/scikitlearn.svg" alt="">scikit-learn</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/opencv.svg" alt="">OpenCV</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/pandas.svg" alt="">Pandas</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/numpy.svg" alt="">NumPy</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/jupyter.svg" alt="">Jupyter</li>
+            </ul>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3><ion-icon name="server-outline"></ion-icon> Backend &amp; MLOps</h3>
+            <ul class="tiles">
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg" alt="">FastAPI</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postgresql.svg" alt="">PostgreSQL</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg" alt="">React</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/typescript.svg" alt="">TypeScript</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/docker.svg" alt="">Docker</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/terraform.svg" alt="">Terraform</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/githubactions.svg" alt="">GitHub Actions</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mlflow.svg" alt="">MLflow</li>
+            </ul>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3><ion-icon name="cloud-outline"></ion-icon> Data &amp; Cloud</h3>
+            <ul class="tiles">
+              <li><ion-icon name="code-slash-outline"></ion-icon>SQL</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlebigquery.svg" alt="">BigQuery</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/dbt.svg" alt="">dbt</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/looker.svg" alt="">Looker Studio</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/airtable.svg" alt="">Airtable</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazonwebservices.svg" alt="">AWS</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlecloud.svg" alt="">Google Cloud</li>
+              <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/selenium.svg" alt="">Selenium</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head section-head-row reveal">
+          <div>
+            <p class="eyebrow mono">03 · Projects</p>
+            <h2 class="section-title">Selected work, <span class="grad-text">shipped to production</span>.</h2>
+          </div>
+          <div class="filters" role="tablist" aria-label="Filter projects">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="genai">Generative AI</button>
+            <button class="chip" data-filter="vision">Computer Vision</button>
+            <button class="chip" data-filter="ml">Machine Learning</button>
+            <button class="chip" data-filter="data">Data &amp; Platforms</button>
+          </div>
         </header>
 
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
- -->
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
+        <div class="projects-grid">
+
+          <article class="project card reveal" data-cat="data">
+            <div class="viz viz-portal" aria-hidden="true">
+              <div class="vp-head"><span class="mono">Install progress</span><span class="mono vp-num">6,412 / 8,000</span></div>
+              <div class="vp-bar"><i style="width:80%"></i></div>
+              <div class="vp-kpis"><span><b>412</b>flags</span><span><b>38</b>sites</span><span><b>97%</b>synced</span></div>
+            </div>
+            <div class="project-body">
+              <p class="tag mono">Industry · Full-stack</p>
+              <h3>Field Operations Portal</h3>
+              <p>A client-facing portal that tracks vehicle hardware installs for fleet customers across ~8K planned vehicles. VIN, unit and address matching works for any client, with row-level security, an hourly incremental sync and 75 automated tests.</p>
+              <ul class="stack mono"><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li></ul>
+            </div>
+          </article>
+
+          <article class="project card reveal" data-cat="vision genai">
+            <div class="viz viz-qc" aria-hidden="true">
+              <div class="qc-frame"><i class="box b1"></i><i class="box b2"></i><span class="qc-lbl mono">device · SN</span></div>
+              <div class="qc-pills mono"><span class="ok">PASS</span><span class="warn">NEEDS REVIEW</span><span class="bad">FAIL</span></div>
+            </div>
+            <div class="project-body">
+              <p class="tag mono">Industry · Multimodal AI</p>
+              <h3>AI Installation QC Engine</h3>
+              <p>Multimodal LLMs and OCR read installation photos, YAML rules run the checks, and a deterministic engine decides PASS / FAIL / NEEDS REVIEW. Results are written back to Airtable with retries, caching and an audit trail.</p>
+              <ul class="stack mono"><li>Gemini</li><li>Gemma</li><li>Anthropic</li><li>OCR</li></ul>
+            </div>
+          </article>
+
+          <article class="project card reveal" data-cat="vision">
+            <div class="viz viz-imei" aria-hidden="true">
+              <div class="ring-wrap"><div class="ring" style="--p:94.4"></div><span>94.4%</span></div>
+              <pre class="mono">SN    A48KD-2291-X <b>✓</b>
+IMEI  35682910… <b>✓</b>
+dup   flagged <b class="w">!</b></pre>
+            </div>
+            <div class="project-body">
+              <p class="tag mono">Industry · Computer Vision</p>
+              <h3>SN / IMEI Extraction &amp; Validation</h3>
+              <p>Gemini 2.5 Flash extracts serial numbers and IMEIs from field photos, regex validates them, and mismatches and duplicates are flagged. It runs over 50K+ QC records with 93.2% photo coverage.</p>
+              <ul class="stack mono"><li>Gemini 2.5 Flash</li><li>FastAPI</li><li>SQLite</li><li>LangSmith</li></ul>
+            </div>
+          </article>
+
+          <article class="project card reveal" data-cat="data ml">
+            <div class="viz viz-kpi" aria-hidden="true">
+              <div class="funnel"><i style="--w:100%"></i><i style="--w:72%"></i><i style="--w:44%"></i><i style="--w:26%"></i></div>
+              <div class="kpi-side"><span class="mono">same-day odds</span><strong class="grad-text">8.1×</strong></div>
+            </div>
+            <div class="project-body">
+              <p class="tag mono">Industry · Analytics</p>
+              <h3>Verizon &amp; RingCentral KPI Dashboards</h3>
+              <p>Looker Studio KPI dashboards on dbt + BigQuery models. One of them is a slot-choice study across 1M+ appointment offers using one-vs-rest odds ratios with Holm-corrected significance.</p>
+              <ul class="stack mono"><li>dbt</li><li>BigQuery</li><li>Looker Studio</li><li>Statistics</li></ul>
+            </div>
+          </article>
+
+          <article class="project card reveal" data-cat="genai">
+            <div class="viz viz-graph" aria-hidden="true">
+              <span class="gnode mono">input</span><i class="gline"></i>
+              <span class="gnode mono">guardrail</span><i class="gline"></i>
+              <span class="gnode mono acc">planner</span><i class="gline"></i>
+              <span class="gnode mono">answer</span>
+            </div>
+            <div class="project-body">
+              <p class="tag mono">Industry · GenAI</p>
+              <h3>RAG Chatbot &amp; LangGraph Agents</h3>
+              <p>A RAG assistant for hardware-installation support, plus agent graphs with guardrail, preprocessing and planner nodes, traced end to end in LangSmith for debugging and evaluation.</p>
+              <ul class="stack mono"><li>LangChain</li><li>LangGraph</li><li>LangSmith</li><li>Vector DB</li></ul>
+            </div>
+          </article>
+
+          <article class="project card reveal" data-cat="data vision">
+            <div class="viz viz-api" aria-hidden="true">
+              <pre class="mono"><span class="m">GET</span> /validate?make=…&amp;id=…
+{
+  <span class="k">"is_valid"</span>: <span class="v">true</span>,
+  <span class="k">"matched_models"</span>: [<span class="s">"…"</span>]
+}</pre>
+            </div>
+            <div class="project-body">
+              <p class="tag mono">Industry · API</p>
+              <h3>Mask Validator &amp; FieldKit</h3>
+              <p>A FastAPI service that validates serial and IMEI formats for 20 telematics device makes using rejection rules and regex matching. It sits alongside FieldKit microservices for VIN analysis, blur detection and screenshot checks.</p>
+              <ul class="stack mono"><li>FastAPI</li><li>Regex</li><li>Terraform</li><li>GitHub Actions</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-title reveal">More projects <span class="mono">· open-source &amp; research</span></h3>
+
+        <div class="mini-grid">
+          <a class="mini card reveal" data-cat="vision ml" href="#experience">
+            <ion-icon name="hand-left-outline"></ion-icon>
+            <div><h4>Haptic-Glove Robotics</h4><p>Slip detection (+18%) and ArUco teleoperation over ROS at IIT Delhi.</p></div>
+            <span class="mini-tag mono">Research</span>
+          </a>
+          <a class="mini card reveal" data-cat="genai" href="https://github.com/suhaibmukhtar/InfoMentorAgent" target="_blank" rel="noopener">
+            <ion-icon name="school-outline"></ion-icon>
+            <div><h4>InfoMentor Agent</h4><p>A tool-calling learning agent that uses Wikipedia, Google and YouTube.</p></div>
+            <ion-icon class="mini-go" name="logo-github"></ion-icon>
+          </a>
+          <a class="mini card reveal" data-cat="genai" href="https://github.com/suhaibmukhtar/PdfAssisstant" target="_blank" rel="noopener">
+            <ion-icon name="document-text-outline"></ion-icon>
+            <div><h4>Diabetes Query Assistant</h4><p>A PDF RAG app that answers questions from source documents.</p></div>
+            <ion-icon class="mini-go" name="logo-github"></ion-icon>
+          </a>
+          <a class="mini card reveal" data-cat="ml" href="https://github.com/suhaibmukhtar/Vehicle-Insurance-Prediction-Pipeline" target="_blank" rel="noopener">
+            <ion-icon name="car-outline"></ion-icon>
+            <div><h4>Vehicle Insurance Pipeline</h4><p>A modular ML pipeline with CI/CD on AWS and FastAPI inference.</p></div>
+            <ion-icon class="mini-go" name="logo-github"></ion-icon>
+          </a>
+          <a class="mini card reveal" data-cat="ml" href="https://github.com/suhaibmukhtar/Credit_Card_fraud_Detection_with_Explanability" target="_blank" rel="noopener">
+            <ion-icon name="card-outline"></ion-icon>
+            <div><h4>Fraud Detection + SHAP</h4><p>XGBoost and Random Forest models with prediction-level explanations.</p></div>
+            <ion-icon class="mini-go" name="logo-github"></ion-icon>
+          </a>
+          <a class="mini card reveal" data-cat="ml" href="https://github.com/suhaibmukhtar/StudentPerformancePrediction" target="_blank" rel="noopener">
+            <ion-icon name="stats-chart-outline"></ion-icon>
+            <div><h4>Student Performance (MLOps)</h4><p>End-to-end ML with MLflow tracking, deployed on AWS EC2.</p></div>
+            <ion-icon class="mini-go" name="logo-github"></ion-icon>
+          </a>
+          <a class="mini card reveal" data-cat="ml" href="https://github.com/suhaibmukhtar/Drug-Review-Sentiment-Analysis" target="_blank" rel="noopener">
+            <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+            <div><h4>Drug Review Sentiment</h4><p>LSTM, GRU and BERT sentiment classification on large review datasets.</p></div>
+            <ion-icon class="mini-go" name="logo-github"></ion-icon>
+          </a>
+          <a class="mini card reveal" data-cat="ml" href="https://github.com/suhaibmukhtar/ML_Multiclassification_app" target="_blank" rel="noopener">
+            <ion-icon name="layers-outline"></ion-icon>
+            <div><h4>Multiclass ML App</h4><p>160 classes at 96% accuracy, served with Flask on AWS EC2.</p></div>
+            <ion-icon class="mini-go" name="logo-github"></ion-icon>
+          </a>
+          <a class="mini card reveal" data-cat="vision" href="https://github.com/suhaibmukhtar/BasketBall_tracking" target="_blank" rel="noopener">
+            <ion-icon name="basketball-outline"></ion-icon>
+            <div><h4>Basketball Tracking</h4><p>Ball detection and tracking in video with dribble counting.</p></div>
+            <ion-icon class="mini-go" name="logo-github"></ion-icon>
+          </a>
+        </div>
+
+        <div class="center reveal">
+          <a class="btn btn-ghost" href="https://github.com/suhaibmukhtar?tab=repositories" target="_blank" rel="noopener"><ion-icon name="logo-github"></ion-icon> See all repositories</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section-alt" id="experience">
+      <div class="container exp-grid">
+        <header class="section-head exp-head reveal">
+          <p class="eyebrow mono">04 · Experience</p>
+          <h2 class="section-title">From research lab to <span class="grad-text">production AI</span>.</h2>
+          <p class="section-lead">Three years of building, with two promotions along the way: Intern → Junior Research Fellow, and AI-ML Developer → Senior Data Scientist.</p>
+          <a href="resumes/Suhaib_Mukhtar_Resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener"><ion-icon name="document-text-outline"></ion-icon> Full resume (PDF)</a>
         </header>
 
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6602.069621922124!2d74.84647499092428!3d34.17102764244956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38e18415a8fcbd59%3A0x57b7f24d31d4eddd!2sWani%20Hama%20Pain%2C%20Srinagar!5e0!3m2!1sen!2sin!4v1701509304638!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-        </section>
-        <section class="contact-form">
-          <h3 class="h3 form-title">Contact</h3>
-          <div class="separator"></div>
-        
-          <ul class="social-list">
-            <li class="social-item">
-              <a href="https://www.facebook.com/darsuhaib74" class="social-link">
-                <ion-icon name="logo-facebook" style="font-size: 32px;"></ion-icon>
-              </a>
-            </li>
-        
-            <li class="social-item">
-              <a href="https://www.linkedin.com/in/suhaib-mukhtar-63777b217" class="social-link">
-                <ion-icon name="logo-linkedin" style="font-size: 32px;"></ion-icon>
-              </a>
-            </li>
-        
-            <li class="social-item">
-              <a href="https://www.instagram.com/suhaib_mukhtar/" class="social-link">
-                <ion-icon name="logo-instagram" style="font-size: 32px;"></ion-icon>
-              </a>
-            </li>
-            <li class="social-item">
-              <a href="https://github.com/suhaibmukhtar" class="social-link">
-                <ion-icon name="logo-github" style="font-size: 32px;"></ion-icon>
-              </a>
-            </li>
-            <li class="social-item">
-              <a href="mailto:suhaibmukhtar2@gmail.com" class="social-link">
-                <ion-icon name="mail" style="font-size: 32px;"></ion-icon>
-              </a>
-            </li>
+        <ol class="timeline">
+          <li class="tl-item current reveal">
+            <span class="tl-dot"></span>
+            <div class="tl-card card">
+              <div class="tl-top">
+                <div><h3>Senior Data Scientist</h3><p class="tl-org">CodefyU · Srinagar, India</p></div>
+                <span class="tl-date mono">Mar 2025 — Present</span>
+              </div>
+              <p class="tl-badge mono">Promoted from AI-ML Developer</p>
+              <ul class="tl-points">
+                <li>Built a client-facing <b>Field Operations Portal</b> (FastAPI, PostgreSQL row-level security, React) tracking ~8K vehicle installs, with 75 automated tests.</li>
+                <li>Built a <b>multimodal AI QC engine</b> and an SN/IMEI pipeline over 50K+ records with a <b>94.4% detection rate</b>.</li>
+                <li>Built <b>dbt + BigQuery models and Looker Studio KPI dashboards</b> for Verizon and RingCentral programs.</li>
+                <li>Built a RAG chatbot, BERT PDF classification and LangGraph agents, and improved a fraud-detection model by ~7%.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="tl-card card">
+              <div class="tl-top">
+                <div><h3>Junior Research Fellow</h3><p class="tl-org">IIT Delhi · Bharti Haptics Lab</p></div>
+                <span class="tl-date mono">Mar 2024 — Apr 2024</span>
+              </div>
+              <ul class="tl-points">
+                <li>Continued haptic-glove robotic pick-and-place research. Applied data cleaning and PCA, improving data quality by ~7%.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="tl-card card">
+              <div class="tl-top">
+                <div><h3>AI/ML Intern</h3><p class="tl-org">IIT Delhi · Bharti Haptics Lab</p></div>
+                <span class="tl-date mono">Nov 2023 — Feb 2024</span>
+              </div>
+              <ul class="tl-points">
+                <li>Developed slip detection for haptic-glove grasping (<b>+18%</b>), plus ArUco tracking and robotic teleoperation with ROS.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl-item edu reveal">
+            <span class="tl-dot"></span>
+            <div class="tl-card card">
+              <div class="tl-top">
+                <div><h3>B.Tech, Computer Science</h3><p class="tl-org">University of Kashmir</p></div>
+                <span class="tl-date mono">2019 — 2023</span>
+              </div>
+              <p class="tl-edu">CGPA 8.14 / 10</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="container">
+        <div class="certs reveal">
+          <p class="eyebrow mono">Certifications</p>
+          <ul>
+            <li><a href="https://www.coursera.org/account/accomplishments/verify/YZ246Z4MBARQ" target="_blank" rel="noopener">Supervised Machine Learning <span>Coursera · Andrew Ng</span><ion-icon name="open-outline"></ion-icon></a></li>
+            <li><a href="https://www.coursera.org/account/accomplishments/verify/L2QZ4J8KADVM" target="_blank" rel="noopener">Fine-tune BERT for Text Classification <span>Coursera</span><ion-icon name="open-outline"></ion-icon></a></li>
+            <li><a href="https://www.coursera.org/account/accomplishments/verify/JWM35W35WSCF" target="_blank" rel="noopener">Crash Course on Python <span>Coursera · Google</span><ion-icon name="open-outline"></ion-icon></a></li>
+            <li><a href="https://www.coursera.org/account/accomplishments/verify/FELP97C6N6QM" target="_blank" rel="noopener">Amazon Echo Reviews Sentiment <span>Coursera</span><ion-icon name="open-outline"></ion-icon></a></li>
+            <li><a href="https://trainings.internshala.com/s/v/160023/4c326095" target="_blank" rel="noopener">Web Development <span>Internshala</span><ion-icon name="open-outline"></ion-icon></a></li>
           </ul>
-        </section>
-        
-          
+        </div>
+      </div>
+    </section>
 
-        </section>
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-copy">
+            <p class="eyebrow mono">05 · Contact</p>
+            <h2 class="section-title">Let's build something <span class="grad-text">intelligent</span>.</h2>
+            <p class="section-lead">Have an AI, ML or data problem worth solving, or a role I'd fit? I'd love to hear about it.</p>
+            <ul class="contact-list">
+              <li><ion-icon name="mail-outline"></ion-icon><a href="mailto:suhaibmukhtar2@gmail.com">suhaibmukhtar2@gmail.com</a></li>
+              <li><ion-icon name="call-outline"></ion-icon><a href="tel:+916005709811">+91 6005709811</a></li>
+              <li><ion-icon name="location-outline"></ion-icon><span>Srinagar, J&amp;K, India · open to remote</span></li>
+            </ul>
+            <div class="hero-social">
+              <a href="https://github.com/suhaibmukhtar" target="_blank" rel="noopener" aria-label="GitHub"><ion-icon name="logo-github"></ion-icon></a>
+              <a href="https://www.linkedin.com/in/suhaib-mukhtar-63777b217" target="_blank" rel="noopener" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+              <a href="mailto:suhaibmukhtar2@gmail.com" aria-label="Email"><ion-icon name="mail-outline"></ion-icon></a>
+            </div>
+          </div>
 
-      </article>
-
-    </div>
+          <form class="contact-form" data-contact-form>
+            <label><span>Name</span><input type="text" name="name" placeholder="Your name" required></label>
+            <label><span>Email</span><input type="email" name="email" placeholder="you@company.com" required></label>
+            <label><span>Message</span><textarea name="message" rows="5" placeholder="Tell me about the role or project…" required></textarea></label>
+            <button type="submit" class="btn btn-primary btn-block">Send message <ion-icon name="send-outline"></ion-icon></button>
+            <p class="form-note mono">Opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
 
   </main>
 
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand"><span class="brand-mark">SM</span><span class="brand-name">Suhaib Mukhtar</span></a>
+      <p class="mono">© <span data-year>2026</span> · AI/ML Engineer &amp; Senior Data Scientist</p>
+      <a href="#home" class="to-top">Back to top <ion-icon name="arrow-up"></ion-icon></a>
+    </div>
+  </footer>
 
-
-
-
-
-  <!--
-    - custom js link
-  -->
   <script src="script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
 </body>
 
 </html>
